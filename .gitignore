@@ -1,0 +1,9 @@
+# Secrets — copy .env.example to .env locally
+.env
+.env.*
+!.env.example
+
+# Runtime demo state (wallet ids, account numbers)
+state.json
+
+node_modules/
